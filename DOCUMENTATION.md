@@ -6,7 +6,6 @@ You can see below the API reference of this module.
 Constructor to initialize the Pinecone API client.
 
 #### Params
-
 - **String** `$apiKey`: The API key for authentication.
 - **String** `$hostUrl`: The base URL of the Pinecone API.
 - **String** `$apiVersion`: The API version, default is `'2025-01'`.
@@ -15,7 +14,6 @@ Constructor to initialize the Pinecone API client.
 Makes an HTTP request to the Pinecone API.
 
 #### Params
-
 - **String** `$method`: HTTP method (GET or POST).
 - **String** `$pathname`: The API endpoint path.
 - **Array** `$data`: The data to send with the request.
@@ -27,7 +25,6 @@ Makes an HTTP request to the Pinecone API.
 Sends a GET request to the Pinecone API.
 
 #### Params
-
 - **String** `$pathname`: The API endpoint path.
 - **Array** `$queryStringParamsAsArray`: Query parameters as an associative array.
 
@@ -38,7 +35,6 @@ Sends a GET request to the Pinecone API.
 Sends a POST request to the Pinecone API.
 
 #### Params
-
 - **String** `$pathname`: The API endpoint path.
 - **Array** `$bodyAsArray`: The request body as an associative array.
 
